@@ -1,8 +1,5 @@
 .env
 .venv/
-venv/
-__pycache__/
-*.pyc
 .git/
 .idea/
 .vscode/
